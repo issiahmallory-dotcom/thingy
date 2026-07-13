@@ -1,0 +1,6 @@
+name = input("Enter your name:")
+print(f"Hello {name}")
+fav1 = input("what type of bread do you want? ")
+fav2 = input("What type of sandwich do you want? ")
+fav3 = input("What type of cheese do you want? ")
+print(f"Do you want a {fav2} {fav1} with {fav3} leg?")
