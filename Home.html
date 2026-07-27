@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+ box-sizing: border-box;
+}
+
+
+body {
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Style the header */
+header {
+ background-color: rgb(232, 206, 13);
+ padding: 30px;
+ text-align: center;
+ font-size: 35px;
+ color: white;
+}
+
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+ float: left;
+ width: 30%;
+ height: 300px; /* only for demonstration, should be removed */
+ background: rgb(12, 12, 12);
+ padding: 20px;
+}
+
+
+/* Style the list inside the menu */
+nav ul {
+ list-style-type: none;
+ padding: 0;
+}
+
+
+article {
+ float: left;
+ padding: 20px;
+ width: 70%;
+ background-color: #f1f1f1;
+ height: 300px; /* only for demonstration, should be removed */
+}
+
+
+/* Clear floats after the columns */
+section::after {
+ content: "";
+ display: table;
+ clear: both;
+}
+
+
+/* Style the footer */
+footer {
+ background-color: #777;
+ padding: 10px;
+ text-align: center;
+ color: white;
+}
+
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+ nav, article {
+   width: 100%;
+   height: auto;
+ }
+}
+</style>
+
+
+</head>
+<body>
+
+
+
+
+<header>
+ <h2>Hidden genius student</h2>
+ <h4>Philadelphia, The Hidden Genius Project Program</h4>
+</header>
+
+
+<section>
+ <nav>
+   <img src="/Users/admin/Desktop/Tya_Website/Webpages/IMG_0279.jpg"
+  alt="Mountain" width="175" height="150">
+
+ </nav>
+  <article>
+   <h1>Issiah</h1>
+   <p>this is my website click the links to find more.</p>
+
+<ul>
+   <!-- Tells the browser to look inside the Webpages folder -->
+   <a href="/Users/admin/Desktop/Issiah_website/Webpages/About me.html">About Me</a>
+</ul>
+
+ </article>
+</section>
+
+
+<footer>
+ <p>&copy; 2026 My Website. All rights reserved.</p>
+</footer>
+
+
+</body>
+</html>
+
+
+
+
